@@ -1,0 +1,190 @@
+
+
+#login_signup{
+
+    width: 100%;    min-height: 860px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    button{
+        width: 170px;   height: 45px;
+        border: none;
+        background-color: #587C83;
+
+        font-size: 16px;
+        font-family: "segoeuiR";
+        color: white;
+
+        margin: 44px auto;
+    }
+
+    input{
+                margin-top: 45px;
+                border: none;
+                border-bottom: 1px solid black;
+
+                font-size: 16px;
+                font-family: "segoeuiR";
+            }
+
+    #loginBlock{
+        display: flex;
+        flex-direction: column;
+        // align-items: center;
+
+        h2{
+            font-size: 26px;
+            font-family: "segoeuiR";
+        }
+
+        #login_Fail{
+            display: none;
+            color: red;
+        }
+        
+        #loginFields{
+            display: flex;
+            flex-direction: column;
+            
+        }
+
+    }
+
+    #signUpBlock{
+
+        display: flex;
+        flex-direction: column;
+        
+        #signUpBlock{}
+        
+        h3{
+            font-size: 16px;
+            font-family: "segoeuiR";
+            margin-bottom: 0;
+        }
+        
+        h2{
+            font-size: 26px;
+            font-family: "segoeuiR";
+            margin-top: 0;  margin-bottom: 0;
+        }
+        
+        #field_fail{
+            display: none;
+            color: red;
+        }
+        
+        #signUpFields{
+            display: flex;
+            flex-direction: column;
+            
+
+        }
+
+    }
+
+}
+
+
+
+//Tablet
+@media(max-width: 1465PX){
+#login_signup{
+
+    flex-direction: column;
+
+    button{
+        width: 120px;   height: 37px;
+        font-size: 12px;
+        margin: 40px auto;
+    }
+
+    input{
+                margin-top: 49px;
+
+                font-size: 11px;
+            }
+
+    #loginBlock{
+  
+        h2{
+            font-size: 12px;
+        }
+
+        #login_Fail{
+            font-size: 12px;
+            color: red;
+        }
+        
+
+    }
+
+    #signUpBlock{
+        
+        h3{
+            font-size: 11px;
+        }
+        
+        h2{
+            font-size: 12px;
+        }
+        
+        #field_fail{
+            color: red;
+            font-size: 12px;
+        } 
+    }
+
+}
+}
+
+//Phone
+@media(max-width: 500PX){
+#login_signup{
+
+    flex-direction: column;
+
+    button{
+        width: 68px;   height: 25px;
+        font-size: 6px;
+        margin: 30px auto;
+    }
+
+    input{
+                margin-top: 55px;
+                font-size: 6px;
+            }
+
+    #loginBlock{
+  
+        h2{
+            font-size: 6px;
+        }
+
+        #login_Fail{
+            font-size: 6px;
+            color: red;
+        }
+        
+
+    }
+
+    #signUpBlock{
+        
+        h3{
+            font-size: 6px;
+        }
+        
+        h2{
+            font-size: 6px;
+        }
+        
+        #field_fail{
+            color: red;
+            font-size: px;
+        } 
+    }
+
+}
+}

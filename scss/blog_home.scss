@@ -1,0 +1,187 @@
+
+.blogBar{
+
+    border: 1px solid #707070;
+    background-color: #587C83;
+    
+    display: flex;
+    justify-content: space-between;
+    width: 77%;
+    margin: 125px auto;
+    
+    .blogVisual{
+        
+        min-width: 622px;   min-height: 463px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+        img{
+            width: 250px;    height: 380px;
+            margin: 40px 88px;
+        }
+    }
+    
+    .blogInfo{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 600px;   height: 100%;
+
+        h2{
+            margin: 60px auto;
+            font-size: 32px;
+            font-family: "segoeuiB";
+            color: white;
+        }
+        
+        p{
+            width: 413px;
+            font-size: 16px;
+            font-family: "segoeuiR";
+            color: white;
+            
+        }
+        
+        button{
+
+            width: 222px;   height: 68px;
+            margin: 36px auto auto auto;
+            background-color: transparent;
+            
+            border: 1px solid white;
+            
+            font-size: 16px;
+            font-family: "segoeuiR";
+            color: white;
+        }
+        
+    }
+
+}
+
+
+//Tablet
+@media(max-width: 1465PX){
+.blogBar{
+
+    max-width: 590PX;
+    margin: 80px auto;
+    
+    .blogVisual{
+        
+        min-width: 300px;   min-height: 229px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+        img{
+            width: 96px;    height: 146px;
+            margin: 40px 20px;
+        }
+    }
+    
+    .blogInfo{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 230px;   height: 100%;
+
+        h2{
+            margin: 22px auto;
+            font-size: 12px;
+            font-family: "segoeuiB";
+            color: white;
+        }
+        
+        p{
+            width: 223px;
+            text-align: center;
+            font-size: 12px;
+            font-family: "segoeuiR";
+            color: white;
+            
+        }
+        
+        button{
+
+            width: 89px;   height: 34px;
+            margin: 16px auto auto auto;
+            background-color: transparent;
+            
+            border: 1px solid white;
+            
+            font-size: 12px;
+            font-family: "segoeuiR";
+            color: white;
+        }
+        
+    }
+
+}
+}
+
+//Phone
+@media(max-width: 500PX){
+
+    .blogBar{
+
+    max-width: 318PX;
+    margin: 55px auto;
+    
+    .blogVisual{
+        
+        min-width: 165px;   min-height: 118px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+        img{
+            width: 46px;    height: 69PX;
+            margin: 16px 15px;
+        }
+    }
+    
+    .blogInfo{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 230px;   height: 100%;
+
+        h2{
+            margin: 9px auto;
+            font-size: 6px;
+            font-family: "segoeuiB";
+            color: white;
+        }
+        
+        p{
+            width: 146PX;
+            text-align: center;
+            font-size: 6px;
+            font-family: "segoeuiR";
+            color: white;
+            
+        }
+        
+        button{
+
+            width: 89px;   height: 34px;
+            margin: 16px auto auto auto;
+            background-color: transparent;
+            
+            border: 1px solid white;
+            
+            font-size: 6px;
+            font-family: "segoeuiR";
+            color: white;
+        }
+        
+    }
+
+}
+
+}

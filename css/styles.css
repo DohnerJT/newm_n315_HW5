@@ -1,0 +1,1296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+#mainBody {
+  min-height: 100%;
+  width: 100%;
+}
+#mainBody nav {
+  border-bottom: 2px solid black;
+  display: flex;
+  flex-direction: row;
+}
+#mainBody nav #serchBar input {
+  background-color: #587C83;
+  opacity: 0.35;
+  border: 1px solid #707070;
+}
+#mainBody nav #serchBar ::placeholder {
+  color: #000;
+}
+#mainBody nav #linkBox {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+#mainBody nav #linkBox a {
+  text-decoration: none;
+  font-family: "segoeuiR";
+  color: black;
+}
+#mainBody #contentBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+  width: 100%;
+}
+#mainBody footer {
+  background-color: #587C83;
+  height: 92px;
+  width: 100%;
+  bottom: 0;
+}
+
+.nav_desktop {
+  height: 108px;
+  width: 100%;
+}
+.nav_desktop #logoBox {
+  display: flex;
+}
+.nav_desktop #logoBox img {
+  height: 73px;
+  width: 73px;
+  margin-left: 33px;
+  margin-bottom: 13px;
+  margin-top: auto;
+}
+.nav_desktop #logoBox h3 {
+  margin-left: 23px;
+  margin-bottom: 30px;
+  margin-top: auto;
+  font-family: "segoeuiR";
+  font-size: 16px;
+}
+.nav_desktop #serchBox #serchBar {
+  height: 100%;
+  width: 889px;
+  position: relative;
+}
+.nav_desktop #serchBox #serchBar img {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  bottom: 31px;
+  left: 126px;
+  z-index: 10;
+}
+.nav_desktop #serchBox #serchBar input {
+  position: absolute;
+  width: 604px;
+  height: 44px;
+  bottom: 20px;
+  left: 117px;
+  padding-left: 42px;
+}
+.nav_desktop #serchBox #serchBar ::placeholder {
+  font-family: "segoeuiR";
+  font-size: 16px;
+}
+.nav_desktop #desktop_menu {
+  display: flex;
+  height: 100%;
+}
+.nav_desktop #desktop_menu #linkBox {
+  gap: 80px;
+}
+.nav_desktop #desktop_menu #linkBox a {
+  margin-bottom: 31px;
+  font-size: 16px;
+}
+.nav_desktop #desktop_menu #linkBox .activePage {
+  font-weight: bolder;
+}
+.nav_desktop #desktop_menu #acountBox {
+  display: flex;
+  flex-direction: row;
+  margin-left: 56px;
+  margin-right: auto;
+}
+.nav_desktop #desktop_menu #acountBox img {
+  height: 47px;
+  width: 47px;
+  margin-left: 13px;
+  margin-bottom: 18px;
+  margin-top: auto;
+}
+.nav_desktop #desktop_menu #acountBox a {
+  margin-bottom: 30px;
+  margin-top: auto;
+  text-decoration: none;
+  color: black;
+  font-family: "segoeuiR";
+  font-size: 16px;
+}
+.nav_desktop #desktop_menu #cartBox {
+  display: flex;
+  flex-direction: row;
+  margin-left: 41px;
+}
+.nav_desktop #desktop_menu #cartBox img {
+  height: 52px;
+  width: 52px;
+  margin-bottom: 13px;
+  margin-top: auto;
+}
+.nav_desktop #desktop_menu #cartBox a {
+  margin-bottom: 28px;
+  margin-top: auto;
+  text-decoration: none;
+  color: black;
+  font-family: "segoeuiR";
+  font-size: 16px;
+}
+
+.nav_tablet {
+  height: 93px;
+  width: 100%;
+}
+.nav_tablet #logoBox {
+  display: flex;
+}
+.nav_tablet #logoBox img {
+  height: 45px;
+  width: 45px;
+  margin-left: 30px;
+  margin-bottom: 15px;
+  margin-top: auto;
+}
+.nav_tablet #logoBox h3 {
+  margin-left: 23px;
+  margin-bottom: 30px;
+  margin-top: auto;
+  font-family: "segoeuiR";
+  font-size: 13px;
+}
+.nav_tablet #serchBox #serchBar {
+  width: 508px;
+  height: 100%;
+  position: relative;
+}
+.nav_tablet #serchBox #serchBar img {
+  width: 23px;
+  height: 23px;
+  position: absolute;
+  bottom: 20px;
+  left: 80px;
+  z-index: 10;
+}
+.nav_tablet #serchBox #serchBar input {
+  position: absolute;
+  width: 298px;
+  height: 23px;
+  bottom: 20px;
+  left: 71px;
+  padding-left: 42px;
+}
+.nav_tablet #serchBox #serchBar ::placeholder {
+  font-family: "segoeuiR";
+  font-size: 13px;
+}
+.nav_tablet #mobile_menu {
+  top: 93px;
+}
+.nav_tablet #mobile_menu_bars {
+  height: 34px;
+  margin-bottom: 36px;
+  margin-top: auto;
+  margin-right: 30px;
+  margin-left: auto;
+  background-color: white;
+}
+
+.nav_phone {
+  height: 55px;
+  width: 100%;
+}
+.nav_phone #logoBox {
+  display: flex;
+}
+.nav_phone #logoBox img {
+  height: 30px;
+  width: 30px;
+  margin-left: 16px;
+  margin-bottom: 7px;
+  margin-top: auto;
+}
+.nav_phone #logoBox h3 {
+  margin-left: 7px;
+  margin-bottom: 13px;
+  margin-top: auto;
+  font-family: "segoeuiR";
+  font-size: 13px;
+}
+.nav_phone #serchBox #serchBar {
+  height: 100%;
+  width: 206px;
+  position: relative;
+}
+.nav_phone #serchBox #serchBar img {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  bottom: 14px;
+  left: 34px;
+  z-index: 10;
+}
+.nav_phone #serchBox #serchBar input {
+  position: absolute;
+  width: 142px;
+  height: 16px;
+  bottom: 14px;
+  left: 28px;
+  padding-left: 25px;
+}
+.nav_phone #serchBox #serchBar ::placeholder {
+  font-family: "segoeuiR";
+  font-size: 11px;
+}
+.nav_phone #mobile_menu {
+  top: 55px;
+}
+.nav_phone #mobile_menu_bars {
+  height: 25px;
+  margin-bottom: 21px;
+  margin-top: auto;
+  margin-right: 12px;
+  margin-left: auto;
+}
+
+nav #mobile_menu {
+  position: fixed;
+  display: none;
+  right: 5px;
+  width: 200px;
+  height: 250px;
+  border: 3px solid black;
+}
+nav #mobile_menu .activePage_mobile {
+  background-color: gray;
+  opacity: 0.75;
+  height: 100px;
+}
+nav #mobile_menu #acountBox {
+  border-bottom: 2px solid black;
+  background-color: white;
+}
+nav #mobile_menu #acountBox a {
+  height: 100%;
+  display: block;
+  text-decoration: none;
+  font-family: "segoeuiR";
+  font-size: 16px;
+  color: black;
+}
+nav #mobile_menu #acountBox a img {
+  margin-left: 20px;
+  height: 30px;
+  width: 30px;
+}
+nav #mobile_menu #cartBox {
+  background-color: white;
+  border-bottom: 2px solid black;
+}
+nav #mobile_menu #cartBox a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  font-family: "segoeuiR";
+  font-size: 16px;
+  color: black;
+}
+nav #mobile_menu #cartBox a img {
+  margin-left: 20px;
+  height: 30px;
+  width: 30px;
+}
+nav #mobile_menu #linkBox {
+  display: block;
+  background-color: white;
+  height: 180px;
+}
+nav #mobile_menu #linkBox a {
+  border-bottom: 2px solid black;
+  padding-left: 20px;
+  display: block;
+  width: 100%;
+  height: 30px;
+  text-decoration: none;
+  font-family: "segoeuiR";
+  font-size: 16px;
+}
+
+@media (max-width: 1820px) {
+  .nav_desktop #desktop_menu #linkBox {
+    gap: 40px;
+  }
+}
+@media (max-width: 1720px) {
+  .nav_desktop #serchBox #serchBar {
+    width: 750px;
+  }
+}
+@media (max-width: 1550px) {
+  .nav_desktop #serchBox #serchBar {
+    width: 650px;
+  }
+  .nav_desktop #serchBox #serchBar input {
+    left: 30px;
+  }
+}
+@media (max-width: 750PX) {
+  .nav_tablet #serchBox #serchBar {
+    width: 220px;
+  }
+  .nav_tablet #serchBox #serchBar img {
+    left: 20px;
+  }
+  .nav_tablet #serchBox #serchBar input {
+    width: 200px;
+    left: 10px;
+  }
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer #footer_title {
+  margin-left: 104px;
+  font-family: "segoeuiR";
+  font-size: 16px;
+  color: white;
+}
+footer #footer_linkbar a {
+  margin: auto 45px;
+  text-decoration: none;
+  font-family: "segoeuiR";
+  font-size: 16px;
+  color: white;
+}
+footer #footer_social {
+  display: flex;
+  justify-content: space-between;
+  gap: 38px;
+  margin-right: 104px;
+}
+footer #footer_social img {
+  height: 44px;
+  aspect-ratio: 1/1;
+}
+
+@media (max-width: 1465PX) {
+  footer #footer_title {
+    margin-left: 19px;
+    font-size: 13px;
+  }
+  footer #footer_linkbar a {
+    font-size: 11px;
+    margin: auto 5px;
+  }
+  footer #footer_social {
+    gap: 15px;
+    margin-right: 19px;
+  }
+  footer #footer_social img {
+    height: 22px;
+  }
+}
+@media (max-width: 500PX) {
+  footer #footer_title {
+    font-size: 6px;
+  }
+  footer #footer_linkbar a {
+    font-size: 6px;
+    margin: auto 19px;
+  }
+  footer #footer_social {
+    margin-right: 19px;
+    gap: 4px;
+  }
+  footer #footer_social img {
+    height: 14px;
+  }
+}
+@font-face {
+  font-family: "segoeuiR";
+  src: url("../fonts/segoeui.ttf");
+}
+@font-face {
+  font-family: "segoeuiB";
+  src: url("../fonts/segoeuib.ttf");
+}
+.navItem {
+  font-family: "segoeuiR";
+  font-size: 16px;
+}
+
+.navItem_phone {
+  font-family: "segoeuiR";
+  font-size: 13px;
+}
+
+#contentBody #home_hero {
+  height: 530px;
+  width: 78%;
+  max-width: 1500px;
+  margin-top: 158px;
+  background-image: linear-gradient(rgba(88, 124, 131, 0.6), rgba(88, 124, 131, 0.6)), url("..//images/home/home-hero.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#contentBody #home_hero #hero_tital {
+  width: 250px;
+  margin: 190px 200px auto auto;
+}
+#contentBody #home_hero #hero_tital h1 {
+  font-family: "segoeuiR";
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  margin-top: 0;
+  margin-bottom: auto;
+}
+#contentBody #home_hero #hero_tital h3 {
+  font-family: "segoeuiR";
+  font-size: 16px;
+  color: white;
+  margin-top: 20px;
+  margin-bottom: auto;
+}
+#contentBody #bookList {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin-top: 170px;
+  margin-bottom: 190px;
+}
+#contentBody #bookList .bookCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 420px;
+}
+#contentBody #bookList .bookCard .bookCover {
+  width: 306px;
+  height: 491px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#contentBody #bookList .bookCard p {
+  margin-top: 50px;
+  max-width: 413px;
+  font-family: "segoeuiR";
+  font-size: 16px;
+  text-align: center;
+}
+#contentBody #bookList .bookCard h2 {
+  font-family: "segoeuiB";
+  font-size: 32px;
+  text-align: center;
+  margin-top: 40px;
+}
+#contentBody #bookList .bookCard button {
+  width: 222px;
+  height: 68px;
+  font-family: "segoeuiR";
+  font-size: 16px;
+  text-align: center;
+  margin-top: 32px;
+  background-color: white;
+}
+
+@media (max-width: 1465px) {
+  #contentBody #home_hero {
+    margin-top: 88px;
+    height: 329px;
+    width: 86%;
+    max-width: 764px;
+    background-image: url("..//images/home/home-hero.png");
+    background-color: #587C83;
+    background-position: 14%;
+    background-size: 273px 181px;
+  }
+  #contentBody #home_hero #hero_tital {
+    width: 95px;
+    margin: 108px 54px auto auto;
+  }
+  #contentBody #home_hero #hero_tital h1 {
+    font-family: "segoeuiR";
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    margin-top: 0;
+    margin-bottom: auto;
+  }
+  #contentBody #home_hero #hero_tital h3 {
+    font-family: "segoeuiR";
+    font-size: 7px;
+    color: white;
+    margin-top: 20px;
+    margin-bottom: auto;
+  }
+  #contentBody #bookList {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin-top: 66px;
+    margin-bottom: 62px;
+  }
+  #contentBody #bookList .bookCard {
+    width: 420px;
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  #contentBody #bookList .bookCard .bookCover {
+    width: 175px;
+    height: 281px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  #contentBody #bookList .bookCard p {
+    max-width: 413px;
+    font-family: "segoeuiR";
+    font-size: 11px;
+    text-align: center;
+  }
+  #contentBody #bookList .bookCard h2 {
+    font-family: "segoeuiB";
+    font-size: 11px;
+    text-align: center;
+    margin-top: 40px;
+  }
+  #contentBody #bookList .bookCard button {
+    width: 222px;
+    height: 68px;
+    font-family: "segoeuiR";
+    font-size: 12px;
+    text-align: center;
+    margin-top: 32px;
+  }
+}
+@media (max-width: 500px) {
+  #contentBody #home_hero {
+    height: 193px;
+    width: 78%;
+    background-image: url("..//images/home/home-hero.png");
+    background-color: #587C83;
+    background-position: 14%;
+    background-size: 116px 77px;
+  }
+  #contentBody #home_hero #hero_tital {
+    width: 76px;
+    margin: 55px 50px auto auto;
+  }
+  #contentBody #home_hero #hero_tital h1 {
+    font-family: "segoeuiR";
+    font-size: 5px;
+    font-weight: bold;
+    color: white;
+    margin-top: 0;
+    margin-bottom: auto;
+  }
+  #contentBody #home_hero #hero_tital h3 {
+    font-family: "segoeuiR";
+    font-size: 5px;
+    color: white;
+    margin-top: 20px;
+    margin-bottom: auto;
+  }
+  #contentBody #bookList .bookCard {
+    width: 167px;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  #contentBody #bookList .bookCard .bookCover {
+    width: 70px;
+    height: 112px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  #contentBody #bookList .bookCard p {
+    margin-top: 15px;
+    font-family: "segoeuiR";
+    font-size: 6px;
+    text-align: center;
+    margin-bottom: 0;
+  }
+  #contentBody #bookList .bookCard h2 {
+    font-family: "segoeuiB";
+    font-size: 6px;
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 0;
+  }
+  #contentBody #bookList .bookCard button {
+    width: 114px;
+    height: 30px;
+    font-family: "segoeuiR";
+    font-size: 6px;
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+.aboutCard {
+  display: flex;
+  margin-bottom: 110px;
+  margin-top: 110px;
+  width: 85%;
+}
+.aboutCard .imgBox img {
+  max-width: 393px;
+}
+.aboutCard .contentBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 40px;
+}
+.aboutCard .contentBox h1 {
+  font-size: 32px;
+  font-family: "segoeuiB";
+  margin-bottom: 40px;
+}
+.aboutCard .contentBox h3 {
+  font-size: 26px;
+  font-family: "segoeuiB";
+  margin-bottom: 40px;
+}
+.aboutCard .contentBox p {
+  font-size: 16px;
+  font-family: "segoeuiB";
+}
+
+@media (max-width: 1465PX) {
+  .aboutCard {
+    display: flex;
+    margin-bottom: 38px;
+    margin-top: 38px;
+    width: 85%;
+  }
+  .aboutCard .imgBox img {
+    width: 208px;
+  }
+  .aboutCard .contentBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 84px;
+  }
+  .aboutCard .contentBox h1 {
+    font-size: 16px;
+    font-family: "segoeuiB";
+    margin-bottom: 25px;
+  }
+  .aboutCard .contentBox h3 {
+    font-size: 8px;
+    font-family: "segoeuiB";
+    margin-bottom: 25px;
+  }
+  .aboutCard .contentBox p {
+    font-size: 11px;
+    font-family: "segoeuiB";
+  }
+}
+@media (max-width: 500PX) {
+  .aboutCard {
+    display: flex;
+    margin-bottom: 61px;
+    margin-top: 61px;
+    width: 85%;
+  }
+  .aboutCard .imgBox img {
+    width: 73px;
+  }
+  .aboutCard .contentBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 17px;
+  }
+  .aboutCard .contentBox h1 {
+    font-size: 6px;
+    font-family: "segoeuiB";
+    margin-bottom: 16px;
+  }
+  .aboutCard .contentBox h3 {
+    font-size: 6px;
+    font-family: "segoeuiB";
+    margin-bottom: 16px;
+  }
+  .aboutCard .contentBox p {
+    font-size: 6px;
+    font-family: "segoeuiB";
+  }
+}
+#bookSection {
+  width: 100%;
+  margin: 180px 0;
+}
+#bookSection h2 {
+  margin: 0 auto 60px 70px;
+  font-size: 26px;
+  font-family: "segoeuiB";
+}
+#bookSection .bookBar {
+  width: 100%;
+  display: flex;
+}
+#bookSection .bookBar .bookCard {
+  display: flex;
+  margin-left: 45px;
+}
+#bookSection .bookBar .bookCard img {
+  width: 205px;
+  height: 311px;
+}
+#bookSection .bookBar .bookCard .bookSet {
+  width: 206px;
+  height: 246px;
+}
+#bookSection .bookBar .bookCard .bookInfo {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  margin-left: 54px;
+}
+#bookSection .bookBar .bookCard .bookInfo p {
+  font-size: 16px;
+  font-family: "segoeuiR";
+}
+#bookSection .bookBar .bookCard .bookInfo h3 {
+  margin-top: 40px;
+  font-size: 16px;
+  font-family: "segoeuiB";
+}
+#bookSection .bookBar .bookCard .bookInfo button {
+  width: 222px;
+  height: 68px;
+  margin-top: 35px;
+  background-color: white;
+  font-size: 16px;
+  font-family: "segoeuiR";
+}
+
+@media (max-width: 1465PX) {
+  #bookSection {
+    margin: 85px 0;
+  }
+  #bookSection h2 {
+    margin: 0 auto 30px 45px;
+    font-size: 12px;
+  }
+  #bookSection .bookBar {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  #bookSection .bookBar .bookCard {
+    margin-left: 200px;
+    margin-top: 64px;
+  }
+  #bookSection .bookBar .bookCard img {
+    width: 81px;
+    height: 122px;
+  }
+  #bookSection .bookBar .bookCard .bookSet {
+    width: 111px;
+    height: 122px;
+  }
+  #bookSection .bookBar .bookCard .bookInfo {
+    display: flex;
+    flex-direction: column;
+    width: 183px;
+    margin-left: 26px;
+  }
+  #bookSection .bookBar .bookCard .bookInfo p {
+    font-size: 11px;
+    font-family: "segoeuiR";
+    margin-bottom: 0;
+  }
+  #bookSection .bookBar .bookCard .bookInfo h3 {
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-size: 11px;
+    font-family: "segoeuiB";
+  }
+  #bookSection .bookBar .bookCard .bookInfo button {
+    width: 126px;
+    height: 38px;
+    margin-top: 16px;
+    background-color: white;
+    font-size: 11px;
+    font-family: "segoeuiR";
+  }
+}
+@media (max-width: 500PX) {
+  #bookSection {
+    margin: 49px 0;
+  }
+  #bookSection h2 {
+    margin: 0 auto 22px 33px;
+    font-size: 6px;
+  }
+  #bookSection .bookBar {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  #bookSection .bookBar .bookCard {
+    margin-left: 90px;
+    margin-bottom: 132px;
+  }
+  #bookSection .bookBar .bookCard img {
+    width: 53px;
+    height: 80px;
+  }
+  #bookSection .bookBar .bookCard .bookSet {
+    width: 69px;
+    height: 75px;
+  }
+  #bookSection .bookBar .bookCard .bookInfo {
+    display: flex;
+    flex-direction: column;
+    width: 102px;
+    margin-left: 26px;
+  }
+  #bookSection .bookBar .bookCard .bookInfo p {
+    font-size: 6px;
+    font-family: "segoeuiR";
+    margin-bottom: 0;
+  }
+  #bookSection .bookBar .bookCard .bookInfo h3 {
+    margin-top: 12px;
+    margin-bottom: 0;
+    font-size: 6px;
+    font-family: "segoeuiB";
+  }
+  #bookSection .bookBar .bookCard .bookInfo button {
+    width: 73px;
+    height: 24px;
+    margin-top: 12px;
+    background-color: white;
+    font-size: 6px;
+    font-family: "segoeuiR";
+  }
+}
+.blogBar {
+  border: 1px solid #707070;
+  background-color: #587C83;
+  display: flex;
+  justify-content: space-between;
+  width: 77%;
+  margin: 125px auto;
+}
+.blogBar .blogVisual {
+  min-width: 622px;
+  min-height: 463px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.blogBar .blogVisual img {
+  width: 250px;
+  height: 380px;
+  margin: 40px 88px;
+}
+.blogBar .blogInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 600px;
+  height: 100%;
+}
+.blogBar .blogInfo h2 {
+  margin: 60px auto;
+  font-size: 32px;
+  font-family: "segoeuiB";
+  color: white;
+}
+.blogBar .blogInfo p {
+  width: 413px;
+  font-size: 16px;
+  font-family: "segoeuiR";
+  color: white;
+}
+.blogBar .blogInfo button {
+  width: 222px;
+  height: 68px;
+  margin: 36px auto auto auto;
+  background-color: transparent;
+  border: 1px solid white;
+  font-size: 16px;
+  font-family: "segoeuiR";
+  color: white;
+}
+
+@media (max-width: 1465PX) {
+  .blogBar {
+    max-width: 590PX;
+    margin: 80px auto;
+  }
+  .blogBar .blogVisual {
+    min-width: 300px;
+    min-height: 229px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .blogBar .blogVisual img {
+    width: 96px;
+    height: 146px;
+    margin: 40px 20px;
+  }
+  .blogBar .blogInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 230px;
+    height: 100%;
+  }
+  .blogBar .blogInfo h2 {
+    margin: 22px auto;
+    font-size: 12px;
+    font-family: "segoeuiB";
+    color: white;
+  }
+  .blogBar .blogInfo p {
+    width: 223px;
+    text-align: center;
+    font-size: 12px;
+    font-family: "segoeuiR";
+    color: white;
+  }
+  .blogBar .blogInfo button {
+    width: 89px;
+    height: 34px;
+    margin: 16px auto auto auto;
+    background-color: transparent;
+    border: 1px solid white;
+    font-size: 12px;
+    font-family: "segoeuiR";
+    color: white;
+  }
+}
+@media (max-width: 500PX) {
+  .blogBar {
+    max-width: 318PX;
+    margin: 55px auto;
+  }
+  .blogBar .blogVisual {
+    min-width: 165px;
+    min-height: 118px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .blogBar .blogVisual img {
+    width: 46px;
+    height: 69PX;
+    margin: 16px 15px;
+  }
+  .blogBar .blogInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 230px;
+    height: 100%;
+  }
+  .blogBar .blogInfo h2 {
+    margin: 9px auto;
+    font-size: 6px;
+    font-family: "segoeuiB";
+    color: white;
+  }
+  .blogBar .blogInfo p {
+    width: 146PX;
+    text-align: center;
+    font-size: 6px;
+    font-family: "segoeuiR";
+    color: white;
+  }
+  .blogBar .blogInfo button {
+    width: 89px;
+    height: 34px;
+    margin: 16px auto auto auto;
+    background-color: transparent;
+    border: 1px solid white;
+    font-size: 6px;
+    font-family: "segoeuiR";
+    color: white;
+  }
+}
+#login_signup {
+  width: 100%;
+  min-height: 860px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#login_signup button {
+  width: 170px;
+  height: 45px;
+  border: none;
+  background-color: #587C83;
+  font-size: 16px;
+  font-family: "segoeuiR";
+  color: white;
+  margin: 44px auto;
+}
+#login_signup input {
+  margin-top: 45px;
+  border: none;
+  border-bottom: 1px solid black;
+  font-size: 16px;
+  font-family: "segoeuiR";
+}
+#login_signup #loginBlock {
+  display: flex;
+  flex-direction: column;
+}
+#login_signup #loginBlock h2 {
+  font-size: 26px;
+  font-family: "segoeuiR";
+}
+#login_signup #loginBlock #login_Fail {
+  display: none;
+  color: red;
+}
+#login_signup #loginBlock #loginFields {
+  display: flex;
+  flex-direction: column;
+}
+#login_signup #signUpBlock {
+  display: flex;
+  flex-direction: column;
+}
+#login_signup #signUpBlock h3 {
+  font-size: 16px;
+  font-family: "segoeuiR";
+  margin-bottom: 0;
+}
+#login_signup #signUpBlock h2 {
+  font-size: 26px;
+  font-family: "segoeuiR";
+  margin-top: 0;
+  margin-bottom: 0;
+}
+#login_signup #signUpBlock #field_fail {
+  display: none;
+  color: red;
+}
+#login_signup #signUpBlock #signUpFields {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1465PX) {
+  #login_signup {
+    flex-direction: column;
+  }
+  #login_signup button {
+    width: 120px;
+    height: 37px;
+    font-size: 12px;
+    margin: 40px auto;
+  }
+  #login_signup input {
+    margin-top: 49px;
+    font-size: 11px;
+  }
+  #login_signup #loginBlock h2 {
+    font-size: 12px;
+  }
+  #login_signup #loginBlock #login_Fail {
+    font-size: 12px;
+    color: red;
+  }
+  #login_signup #signUpBlock h3 {
+    font-size: 11px;
+  }
+  #login_signup #signUpBlock h2 {
+    font-size: 12px;
+  }
+  #login_signup #signUpBlock #field_fail {
+    color: red;
+    font-size: 12px;
+  }
+}
+@media (max-width: 500PX) {
+  #login_signup {
+    flex-direction: column;
+  }
+  #login_signup button {
+    width: 68px;
+    height: 25px;
+    font-size: 6px;
+    margin: 30px auto;
+  }
+  #login_signup input {
+    margin-top: 55px;
+    font-size: 6px;
+  }
+  #login_signup #loginBlock h2 {
+    font-size: 6px;
+  }
+  #login_signup #loginBlock #login_Fail {
+    font-size: 6px;
+    color: red;
+  }
+  #login_signup #signUpBlock h3 {
+    font-size: 6px;
+  }
+  #login_signup #signUpBlock h2 {
+    font-size: 6px;
+  }
+  #login_signup #signUpBlock #field_fail {
+    color: red;
+    font-size: px;
+  }
+}
+#blog_hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 530px;
+  width: 78%;
+  max-width: 1500px;
+  margin-top: 158px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#blog_hero #hero_tital {
+  text-align: center;
+  width: auto;
+}
+#blog_hero #hero_tital h1 {
+  font-family: "segoeuiB";
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 58px;
+}
+#blog_hero #hero_tital h3 {
+  font-family: "segoeuiB";
+  font-size: 16px;
+  color: white;
+}
+
+.articleWide {
+  display: flex;
+  width: 78%;
+  max-width: 1500px;
+  margin: 70px auto;
+}
+.articleWide img {
+  width: 250px;
+  height: 380px;
+}
+.articleWide .articleBox {
+  margin-left: 35px;
+}
+.articleWide .articleBox h3 {
+  margin-bottom: 58px;
+  font-size: 26px;
+  font-family: "segoeuiB";
+}
+.articleWide .articleBox p {
+  font-size: 16px;
+  font-family: "segoeuiB";
+}
+
+.articleEven {
+  display: flex;
+  width: 78%;
+  max-width: 1500px;
+  margin: 150px auto;
+}
+.articleEven img {
+  width: 622px;
+  height: 463px;
+}
+.articleEven .articleBox {
+  margin-left: 35px;
+}
+.articleEven .articleBox p {
+  font-size: 16px;
+  font-family: "segoeuiR";
+}
+
+.cartItem {
+  display: flex;
+  border-bottom: 1px solid black;
+  width: 100%;
+  height: 415px;
+  margin: 48px 0;
+}
+.cartItem img {
+  width: 205px;
+  height: 317px;
+  margin-left: 135px;
+}
+.cartItem .itemInfo {
+  margin-left: 22px;
+}
+.cartItem .itemInfo .title {
+  font-size: 16px;
+  font-family: "segoeuiB";
+  margin-bottom: 17px;
+}
+.cartItem .itemInfo .price {
+  font-size: 16px;
+  font-family: "segoeuiB";
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+.cartItem .itemInfo .stock {
+  font-size: 16px;
+  font-family: "segoeuiR";
+  font-weight: lighter;
+  margin-top: 0;
+  margin-bottom: 47px;
+}
+.cartItem .itemInfo .qte {
+  display: flex;
+  gap: 7px;
+}
+.cartItem .itemInfo .qte h4 {
+  font-size: 16px;
+  font-family: "segoeuiR";
+  font-weight: lighter;
+}
+.cartItem .itemInfo .qte a {
+  font-size: 16px;
+  font-family: "segoeuiR";
+  font-weight: lighter;
+}

@@ -1,0 +1,56 @@
+.cartItem{
+    display: flex;
+    border-bottom: 1px solid black;
+
+    width:100%; height: 415px;
+    margin: 48px 0;
+
+    img{
+        width: 205px;    height: 317px;
+        margin-left: 135px;
+    }
+
+    .itemInfo{
+        margin-left: 22px;
+
+        .title{
+
+            font-size: 16px;
+            font-family: "segoeuiB";
+            margin-bottom: 17px;
+        }
+        
+        .price{
+            
+            font-size: 16px;
+            font-family: "segoeuiB";
+            margin-top: 0;  margin-bottom: 5px;
+        }
+        
+        .stock{
+            
+            font-size: 16px;
+            font-family: "segoeuiR";
+            font-weight: lighter;
+            margin-top: 0;  margin-bottom: 47px;
+        }
+        
+        .qte{
+            display: flex;
+            gap: 7px;
+            h4{
+                font-size: 16px;
+                font-family: "segoeuiR";
+                font-weight: lighter;
+                
+            }
+            
+            a{
+                font-size: 16px;
+                font-family: "segoeuiR";
+                font-weight: lighter;
+
+            }
+        }
+    }
+}

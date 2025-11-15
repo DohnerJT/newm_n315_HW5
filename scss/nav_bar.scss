@@ -1,0 +1,394 @@
+
+
+.nav_desktop{
+
+    height: 108px;        width: 100%;
+
+   #logoBox{
+    display: flex;
+
+    img{
+        height: 73px;       width: 73px;
+        margin-left: 33px;  margin-bottom: 13px;    margin-top: auto;
+    };
+
+    h3{
+        margin-left: 23px;  margin-bottom: 30px;    margin-top: auto;
+        font-family: "segoeuiR";
+        font-size: 16px;
+    }
+   }
+
+   #serchBox{
+       
+       #serchBar{
+           height: 100%;
+           width: 889px;
+           
+           
+           position: relative;
+           
+           img{
+            width: 25px;   height: 25px;
+            position: absolute;
+            bottom: 31px;   left: 126px;
+            z-index: 10;
+
+        }
+
+        input{
+            position: absolute;
+
+            width: 604px;   height: 44px;
+            bottom: 20px; left: 117px;
+            padding-left: 42px;
+
+        }
+
+        ::placeholder{
+                font-family: "segoeuiR";
+                font-size: 16px;
+        }
+
+    }
+
+   }
+
+   #desktop_menu{
+    //    background-color: pink;
+    display: flex;
+       height: 100%;   
+       
+       #linkBox{
+            gap: 80px;
+            
+            a{
+                margin-bottom: 31px;
+                font-size: 16px;
+            }
+
+            .activePage{
+                font-weight: bolder;
+            }
+        }
+
+        #acountBox{
+            display: flex;
+            flex-direction: row;            
+            margin-left: 56px;  margin-right: auto;
+
+            img{
+                height: 47px;       width: 47px;
+                margin-left: 13px;
+                margin-bottom: 18px;    margin-top: auto;
+            }
+            
+            a{
+                margin-bottom: 30px;    margin-top: auto;
+                text-decoration: none;
+                color: black;
+                font-family: "segoeuiR";
+                font-size: 16px;
+                
+            }
+            
+        }
+        
+        #cartBox{
+            display: flex;
+            flex-direction: row;
+            margin-left: 41px;
+            
+            
+            img{
+                height: 52px;       width: 52px;
+                margin-bottom: 13px;    margin-top: auto;
+                
+            }
+            
+            a{
+                margin-bottom: 28px;    margin-top: auto;
+                text-decoration: none;
+                color: black;
+                font-family: "segoeuiR";
+                font-size: 16px;
+
+            }
+        }
+
+   }
+
+}
+
+.nav_tablet{
+
+    height: 93px;        width: 100%;
+    // flex:0 0 auto;
+
+    #logoBox{
+    display: flex;
+
+    img{
+        height: 45px;       width: 45px;
+        margin-left: 30px;  margin-bottom: 15px;    margin-top: auto;
+    };
+
+    h3{
+        margin-left: 23px;  margin-bottom: 30px;    margin-top: auto;
+        font-family: "segoeuiR";
+        font-size: 13px;
+    }
+   }
+
+   #serchBox{
+
+       
+       #serchBar{
+        
+        width: 508px;        height: 100%;
+        position: relative;
+
+        img{
+            width: 23px;   height: 23px;
+            position: absolute;
+            bottom: 20px;   left: 80px;
+            z-index: 10;
+
+        }
+
+        input{
+            position: absolute;
+
+            width: 298px;   height: 23px;
+            bottom: 20px; left: 71px;
+            padding-left: 42px;
+
+        }
+
+        ::placeholder{
+                font-family: "segoeuiR";
+                font-size: 13px;
+        }
+
+    }
+   }
+
+   #mobile_menu{
+         top: 93px;
+    }
+
+    #mobile_menu_bars{
+        height: 34px;
+        margin-bottom: 36px;    margin-top: auto;
+        margin-right: 30px;     margin-left: auto;
+        background-color: white;
+    }
+}
+
+.nav_phone{
+
+    height: 55px;        width: 100%;
+
+    #logoBox{
+    display: flex;
+
+    img{
+        height: 30px;       width: 30px;
+        margin-left: 16px;  margin-bottom: 7px;    margin-top: auto;
+    };
+
+    h3{
+        margin-left: 7px;  margin-bottom: 13px;    margin-top: auto;
+        font-family: "segoeuiR";
+        font-size: 13px;
+    }
+   }
+
+   #serchBox{
+    
+    #serchBar{
+        
+        height: 100%;   width: 206px;
+        position: relative;
+
+        img{
+            width: 16px;   height: 16px;
+            position: absolute;
+            bottom: 14px;   left: 34px;
+            z-index: 10;
+
+        }
+
+        input{
+            position: absolute;
+
+            width: 142px;   height: 16px;
+            bottom: 14px; left: 28px;
+            padding-left: 25px;
+
+        }
+
+        ::placeholder{
+                font-family: "segoeuiR";
+                font-size: 11px;
+        }
+
+    }
+   }
+
+   #mobile_menu{
+        top: 55px;
+        
+
+    }
+
+    #mobile_menu_bars{
+        height: 25px;
+        margin-bottom: 21px;    margin-top: auto;
+        margin-right: 12px;     margin-left: auto;
+    }
+}
+
+nav{
+    
+    #mobile_menu{
+        position: fixed;
+        display: none;
+        right: 5px;
+        
+        width: 200px;   height: 250px;
+        border: 3px solid black;
+
+        .activePage_mobile{
+            background-color: gray;
+            opacity: .75;
+            
+            height: 100px;
+        }
+
+        #acountBox{
+    
+            border-bottom: 2px solid black;
+            background-color: white;
+            
+            a{
+                // width: 100%;    
+                height: 100%;
+                display: block;
+                text-decoration: none;
+                font-family: "segoeuiR";
+                font-size: 16px;
+                color: black;
+                
+                img{
+                    margin-left: 20px;
+                    height: 30px;   width: 30px;
+                }
+            }
+        }
+        
+        #cartBox{
+            background-color: white;
+            
+            border-bottom: 2px solid black;
+            
+            a{
+                display: block;
+                width: 100%;    height: 100%;
+                text-decoration: none;
+                font-family: "segoeuiR";
+                font-size: 16px;
+                color: black;
+                
+                img{
+                    margin-left: 20px;
+                    height: 30px;   width: 30px;
+                }
+            }
+        }
+
+        #linkBox{
+            
+            display: block;
+            background-color: white;
+            height: 180px;
+            a{
+                border-bottom: 2px solid black;
+                padding-left: 20px;
+                display: block;
+                width: 100%;    height: 30px;
+                text-decoration: none;
+                font-family: "segoeuiR";
+                font-size: 16px;
+                
+            }
+        }
+    }
+}
+
+@media(max-width: 1820px){
+    
+    .nav_desktop{
+        #desktop_menu{
+            #linkBox{
+                gap: 40px;
+            }
+        }
+    }
+
+
+}
+
+@media(max-width: 1720px){
+    
+    .nav_desktop{
+        #serchBox{
+            #serchBar{
+                width: 750px;
+            }
+        }
+    }
+
+
+}
+
+@media(max-width: 1550px){
+    
+    .nav_desktop{
+        #serchBox{
+            #serchBar{
+                width: 650px;
+                input{
+                    left: 30px;
+                }
+            }
+        }
+    }
+    
+    
+}
+
+@media(max-width: 750PX){
+    
+    .nav_tablet{
+        #serchBox{
+            #serchBar{
+                width: 220px;
+                img{
+                    left: 20px;
+                }
+                input{
+                    width: 200px;
+                    left: 10px;
+                }
+            }
+        }
+
+        #mobile_menu_bars{
+
+        }
+    }
+
+
+}
+
